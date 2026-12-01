@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0 (2026-11-30)
+
+First stable release.
+
+- Updated `PLUGIN_OVERVIEW.md` and listing description for the BB Community marketplace.
+- Downsized `docs/sceneries.png` to `1800×1501` (1.38 MiB) while keeping crisp pixel-art edges.
+
 ## 0.7.0 (2026-11-19)
 
 Ski runs at the Mountain Cabin, and shorter walks everywhere.

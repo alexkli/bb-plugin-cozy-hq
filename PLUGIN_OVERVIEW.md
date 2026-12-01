@@ -1,7 +1,7 @@
 ## What you get
 
 - A full-panel **pixel-art office** where every thread is a little worker. Where it is tells you what it's doing: busy threads at their desks, planners at the whiteboard, threads that need you in the waiting room, idle ones in the kitchen or lounge. One click puts a name tag over everyone, solid for unread and outlined for read.
-- **Office life**: idle agents get together for coffee, a hallway chat, ping-pong or darts, with comic speech bubbles about tech news, small talk or what their thread actually did. They have lunch together after noon (a delivery brings pizza, sushi, burgers, tacos or ramen; some bring a lunchbox). Someone occasionally gets a (harmless) shock in the server room, and a technician comes round to fix things, up a ladder if need be.
+- **Office life**: idle agents get together for coffee, a hallway chat, ping-pong or darts, with comic speech bubbles about tech news, small talk or what their thread did. They have lunch together after noon (pizza, sushi, burgers, tacos or ramen delivered, or a lunchbox). Someone occasionally gets a (harmless) shock in the server room, and a technician comes round to fix things, up a ladder if need be. At the mountain cabin they take the chairlift up and ski down together.
 - **Plans for your review** are presented at the whiteboard in the glass meeting room. When you're writing a prompt for a thread, it sits in your office going over documents with you.
 - **Thirteen sceneries**, one click away: the classic office, neon city streets, tents among the redwoods, a surf villa, a New York penthouse, a dusty forgotten annex, a school, a startup house, a mountain cabin, a villain's lair in a volcano, a spaceship, a coffee shop, and a home office where everyone works from home and meets on video calls. Each with its own floor plan, pets, visitors and things to click; same people and events, different world.
 - **A short tour** the first time you open it, one thing at a time; take it again from the sticky-note legend.
@@ -12,7 +12,7 @@
 - **Office events** for idle threads (parties, cake, karaoke, cornhole, darts, kids day…) and **festivals** through the year with decorations and their own party: snow day, Lunar New Year, Valentine's Day, Carnival, St. Patrick's Day, Holi, Easter, Maifest, summer, Oktoberfest, Halloween, Diwali, Laternenfest, Thanksgiving and the holidays.
 - Lots to **click**, with synthesized sounds: the espresso machine, vending machine, piano, dartboard, plants, the globe, the couch, your own desk (whistles for the dog), and the windows (birds, crickets, rain, a foghorn…). Sound, scenery and the buddy live behind the gear at the top right. And every scenery hides a few easter eggs of its own for you to find.
 - An **office buddy** that strolls in a corner of bb wherever you are (inside a thread, as that thread's figure), counting the threads with news since you last looked; the rail icon shows the same count.
-- Fits any panel, including a phone held upright, and stays light on your computer: it pauses when the panel is off screen.
+- Fits any panel, including a phone held upright, and stays light: it pauses when off screen.
 
 ## Good to know
 
