@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-cozy-hq",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Watch every bb thread as a pixel-art worker in a live office: busy at desks, planning at the whiteboard, or waiting on you. Switch between 13 sceneries with their own floor plans, pets, festivals, and sound, or follow unread threads with a corner buddy. A wall pinboard shows provider usage next to a live office TV with tech headlines and your local weather. Optional weather and news channels query Open-Meteo, geojs.io, and your chosen RSS feed.",
   "keywords": [
     "bb-plugin",
@@ -11,7 +11,10 @@
     "usage"
   ],
   "license": "MIT",
-  "author": "Alexander Klimetschek",
+  "author": {
+    "name": "Alexander Klimetschek",
+    "url": "https://github.com/alexkli"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/alexkli/bb-plugin-cozy-hq.git"

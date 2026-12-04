@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-12-04)
+
+- **Author name in the marketplace listing**: `package.json` gives the author as an object, so the BB Community marketplace shows "Alexander Klimetschek" instead of the GitHub login.
+
 ## 1.0.1 (2026-12-03)
 
 - **Marketplace listing in the release**: `package.json` now carries the category, the Themes & Appearance secondary category and the six screenshots, so the BB Community marketplace reads them from the plugin itself.
