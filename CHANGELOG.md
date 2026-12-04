@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-03)
+
+- **Marketplace listing in the release**: `package.json` now carries the category, the Themes & Appearance secondary category and the six screenshots, so the BB Community marketplace reads them from the plugin itself.
+- **The buddy stays in view**: narrowing the bb window no longer pushes the corner buddy off the left edge; it returns to its saved spot when the window grows again.
+
 ## 1.0.0 (2026-11-30)
 
 First stable release.
