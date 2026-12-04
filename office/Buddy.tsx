@@ -107,6 +107,15 @@ export function Buddy(props: Props) {
   });
   const [hover, setHover] = useState(false);
   const drag = useRef<{ x: number; y: number; right: number; bottom: number; moved: boolean } | null>(null);
+  // Its spot is kept from the right and bottom edges, so narrowing the window
+  // would push it off the left (or top). Follow the window's size and keep it
+  // inside; the saved spot stays, so it moves back when the window grows.
+  const [viewport, setViewport] = useState(() => ({ w: window.innerWidth, h: window.innerHeight }));
+  useEffect(() => {
+    const onResize = () => setViewport({ w: window.innerWidth, h: window.innerHeight });
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
 
   // Rotate every 20 s (needy agents rotate among themselves).
   useEffect(() => {
@@ -204,6 +213,10 @@ export function Buddy(props: Props) {
   const kind = waitKindOf(current);
   const width = TRACK + CHAR_W * S;
   const height = (CHAR_H + TOP) * S;
+  const shown = {
+    right: Math.max(0, Math.min(viewport.w - width, pos.right)),
+    bottom: Math.max(0, Math.min(viewport.h - height, pos.bottom)),
+  };
   const savePos = (p: { right: number; bottom: number }) => {
     try {
       window.localStorage.setItem(`${props.storageKey}:buddy-pos`, JSON.stringify(p));
@@ -217,12 +230,12 @@ export function Buddy(props: Props) {
       className="chq-buddy"
       data-bb-plugin-root=""
       data-bb-plugin={props.pluginId}
-      style={{ right: pos.right, bottom: pos.bottom, width, height }}
+      style={{ right: shown.right, bottom: shown.bottom, width, height }}
       onPointerEnter={() => setHover(true)}
       onPointerLeave={() => setHover(false)}
       onPointerDown={(e) => {
         (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
-        drag.current = { x: e.clientX, y: e.clientY, right: pos.right, bottom: pos.bottom, moved: false };
+        drag.current = { x: e.clientX, y: e.clientY, right: shown.right, bottom: shown.bottom, moved: false };
       }}
       onPointerMove={(e) => {
         const d = drag.current;
